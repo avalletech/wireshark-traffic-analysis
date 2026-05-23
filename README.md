@@ -54,7 +54,7 @@ Packet capture and protocol analysis exercises from CST 3507 (Advanced Single LA
 ## Tools Used
 
 - Wireshark
-- Windows 10 host machine
+- Windows 11 host machine
 - Live network interface capture
 
 ---
